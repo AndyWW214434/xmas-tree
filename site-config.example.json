@@ -1,0 +1,7 @@
+{
+  "redeemApi": "/api/redeem",
+  "buyUrl": "https://你的商品链接",
+  "price": "¥9.9",
+  "icp": "京ICP备2026000000号-1",
+  "contact": "有问题请联系：你的小红书号或微信号"
+}

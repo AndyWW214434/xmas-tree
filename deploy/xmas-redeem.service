@@ -1,0 +1,19 @@
+# 放到 /etc/systemd/system/xmas-redeem.service，然后：
+#   systemctl daemon-reload && systemctl enable --now xmas-redeem
+[Unit]
+Description=星光圣诞树 兑换码服务
+After=network.target
+
+[Service]
+WorkingDirectory=/var/www/xmas-tree
+ExecStart=/usr/bin/node server/redeem-server.mjs
+Environment=PORT=8787
+Environment=HOST=127.0.0.1
+Environment=TRUST_PROXY=1
+Environment=MAX_DEVICES=2
+Environment=REDEEM_DATA=/var/lib/xmas-redeem
+Restart=always
+User=www-data
+
+[Install]
+WantedBy=multi-user.target

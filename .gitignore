@@ -1,0 +1,11 @@
+# build output and recordings
+dist/
+videos/
+# real site settings and redeem-code data stay on the server only
+site-config.json
+server/data/
+# local tools
+.claude/
+__pycache__/
+node_modules/
+.DS_Store
